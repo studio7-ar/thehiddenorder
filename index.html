@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#09090d">
+
+    <title>The Hidden Order | Riddle Challenge</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<main>
+
+    <header class="top">
+        <div class="brand">✦ The Hidden Order</div>
+        <div class="status">An invitation awaits</div>
+    </header>
+
+    <section class="hero">
+        <div class="sigil">☽ ✧ ☾</div>
+        <div class="eyebrow">A test of wit and patience</div>
+
+        <h1>The Mystery<br>Begins Here</h1>
+
+        <p class="sub">
+            Three riddles stand between you and the hidden creation.
+            Read carefully. The answer is often closer than it seems.
+        </p>
+    </section>
+
+    <!-- RIDDLE CHALLENGE -->
+    <section class="card" id="challenge">
+
+        <div class="progress-head">
+            <span id="stage">Riddle 01 / 03</span>
+            <span id="progressText">0% complete</span>
+        </div>
+
+        <div class="track">
+            <div class="fill" id="progress"></div>
+        </div>
+
+        <div class="riddle-no">The first inscription</div>
+
+        <h2 id="question"></h2>
+
+        <label for="answer">Your answer</label>
+
+        <input
+            id="answer"
+            autocomplete="off"
+            placeholder="Enter your answer..."
+        >
+
+        <div class="actions">
+            <button id="submit">Submit answer</button>
+            <button class="secondary" id="hint">Reveal a hint</button>
+        </div>
+
+        <div
+            class="feedback"
+            id="feedback"
+            aria-live="polite">
+        </div>
+
+    </section>
+
+    <!-- REWARD SECTION -->
+    <section class="card reward hidden" id="reward">
+
+        <div class="sigil">✧</div>
+
+        <div class="eyebrow">The seal is broken</div>
+
+        <h2>You have uncovered the prompt.</h2>
+
+        <p class="sub">
+            Your reward is below. Copy it, then open an AI image
+            generator and paste it into the prompt box.
+        </p>
+
+        <div class="prompt" id="prompt"></div>
+
+        <div class="actions">
+            <button id="copy">Copy AI prompt</button>
+            <button class="secondary" id="restart">
+                Restart challenge
+            </button>
+        </div>
+
+        <div
+            class="feedback"
+            id="copyFeedback"
+            aria-live="polite">
+        </div>
+
+        <div class="links">
+            <a href="https://chatgpt.com/" target="_blank" rel="noopener">
+                Open ChatGPT ↗
+            </a>
+
+            <a href="https://gemini.google.com/" target="_blank" rel="noopener">
+                Open Gemini ↗
+            </a>
+        </div>
+
+    </section>
+
+    <!-- ORGANIZER TOOLS -->
+    <details class="admin">
+
+        <summary>Organizer tools · QR code</summary>
+
+        <p>
+            After publishing this page, paste its public URL below
+            to create a QR code for participants. A QR code cannot
+            point to a local file on your device.
+        </p>
+
+        <div class="qrrow">
+
+            <input
+                id="siteUrl"
+                type="url"
+                placeholder="https://your-site-url.com"
+            >
+
+            <button id="makeQr">Create QR</button>
+
+            <img
+                id="qr"
+                class="hidden"
+                alt="QR code for the challenge"
+            >
+
+        </div>
+
+        <p>
+            For a real event, publish this file using a static host
+            such as GitHub Pages, Netlify, or your institution's
+            web hosting. Share the published URL, not the local file.
+        </p>
+
+    </details>
+
+    <div class="foot">
+        KEEP YOUR ANSWERS CLOSE. THE ORDER REMEMBERS.
+    </div>
+
+</main>
+
+<!-- External JavaScript -->
+<script src="js/script.js"></script>
+
+</body>
+</html>
